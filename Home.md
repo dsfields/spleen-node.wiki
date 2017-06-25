@@ -6,4 +6,80 @@ Welcome to the spleen-node wiki!
 
 * __1.2.0__: support for the `search` and `nsearch` operators, which allow for full-text index queries.
 
-* __1.3.0__: support for 
+* __1.3.0__: support for geospatial queries:
+  + _Literals_
+    - Coordinate
+    - Bounding Box (polygons and ellipses)
+  + _Operators_
+    - Compare whether or not a coordinate is within a bounding box.
+    - Compare whether or not two bounding boxes intersect with one another.
+
+* __1.4.0__: support for a variety of functions:
+  + _Math_
+    - Add
+    - Subtract
+    - Multiply
+    - Divide
+    - Absolute value
+    - Arccosine
+    - Hyperbolic arccosine
+    - Arcsine
+    - Hyperbolic arcsine
+    - Arctangent
+    - Hyperbolic arctangent
+    - Arctangent of the quotient of two numbers
+    - Cube root
+    - Ceiling
+    - Cosine
+    - Hyperbolic cosine
+    - Exponent of Euler's constant
+    - Floor
+    - Square root of the sum of squares
+    - Natural logarithm
+    - Base 10 logarithm
+    - Base 2 logarithm
+    - Max of two or more numbers
+    - Min of two ore more numbers
+    - Exponents
+    - Pseudo-random number
+    - Round
+    - Sine
+    - Hyperbolic sine
+    - Square root
+    - Tangent
+    - Hyperbolic tangent
+    - Truncate
+  + _String_
+    - Concat
+    - Join
+    - Substring
+    - Reverse
+    - Replace
+    - Index of character
+    - Last index of character
+    - Char at index
+    - Upper case
+    - Lower case
+    - Trim
+    - Right trim
+    - Left trim
+    - Repeat
+    - Ends with
+    - Starts with
+    - Pad left
+    - Pad right
+  + _Date/time_
+    - Now
+    - Add minutes
+    - Add hours
+    - Add days
+    - Add weeks
+    - Add years
+    - Subtract minutes
+    - Subtract hours
+    - Subtract days
+    - Subtract weeks
+    - Subtract years
+    - Year
+    - Month
+    - Day of week
