@@ -2,7 +2,7 @@ Welcome to the spleen-node wiki!
 
 ## Roadmap
 
-* __1.1.0__: support for the `nil` literal.
+* ~~__1.1.0__: support for the `nil` literal.~~
 
 * __1.2.0__: support for reordering statements given an ordered set of field targets.
 
