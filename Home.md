@@ -4,9 +4,11 @@ Welcome to the spleen-node wiki!
 
 * __1.1.0__: support for the `nil` literal.
 
-* __1.2.0__: support for the `search` and `nsearch` operators, which allow for full-text index queries.
+* __1.2.0__: support for reordering statements given an ordered set of field targets.
 
-* __1.3.0__: support for geospatial queries:
+* __1.3.0__: support for the `search` and `nsearch` operators, which allow for full-text index queries.
+
+* __1.4.0__: support for geospatial queries:
   + _Literals_
     - Coordinate
     - Bounding Box (polygons and ellipses)
@@ -14,7 +16,7 @@ Welcome to the spleen-node wiki!
     - Compare whether or not a coordinate is within a bounding box.
     - Compare whether or not two bounding boxes intersect with one another.
 
-* __1.4.0__: support for a variety of functions:
+* __1.5.0__: support for a variety of functions:
   + _Math_
     - Add
     - Subtract
