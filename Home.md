@@ -16,7 +16,7 @@ Welcome to the spleen-node wiki!
     - Compare whether or not a coordinate is within a bounding box.
     - Compare whether or not two bounding boxes intersect with one another.
 
-* __1.5.0: support for arithmetic operators:
+* __1.5.0__: support for arithmetic operators:
   + Add
   + Subtract
   + Multiply
