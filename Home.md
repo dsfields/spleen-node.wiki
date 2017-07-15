@@ -16,12 +16,15 @@ Welcome to the spleen-node wiki!
     - Compare whether or not a coordinate is within a bounding box.
     - Compare whether or not two bounding boxes intersect with one another.
 
-* __1.5.0__: support for a variety of functions:
+* __1.5.0: support for arithmetic operators:
+  + Add
+  + Subtract
+  + Multiply
+  + Divide
+  + Modulus
+
+* __1.6.0__: support for a variety of functions:
   + _Math_
-    - Add
-    - Subtract
-    - Multiply
-    - Divide
     - Absolute value
     - Arccosine
     - Hyperbolic arccosine
