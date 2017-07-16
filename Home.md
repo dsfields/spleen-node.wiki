@@ -4,7 +4,7 @@ Welcome to the spleen-node wiki!
 
 * ~~__1.1.0__: support for the `nil` literal.~~
 
-* __1.2.0__: support for reordering statements given an ordered set of field targets.
+* ~~__1.2.0__: support for reordering statements given an ordered set of field targets.~~
 
 * __1.3.0__: support for the `search` and `nsearch` operators, which allow for full-text index queries.
 
@@ -16,14 +16,16 @@ Welcome to the spleen-node wiki!
     - Compare whether or not a coordinate is within a bounding box.
     - Compare whether or not two bounding boxes intersect with one another.
 
-* __1.5.0__: support for arithmetic operators:
+* __1.5.0__: normalize() method that simplifies expressions, and standardizes the order of tuples in a `Clause`.
+
+* __1.6.0__: support for arithmetic operators:
   + Add
   + Subtract
   + Multiply
   + Divide
   + Modulus
 
-* __1.6.0__: support for a variety of functions:
+* __1.7.0__: support for a variety of functions:
   + _Math_
     - Absolute value
     - Arccosine
