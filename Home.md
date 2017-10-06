@@ -6,11 +6,13 @@ Welcome to the spleen-node wiki!
 
 * ~~__1.2.0__: support for reordering statements given an ordered set of field targets.~~
 
-* __1.3.0__: support for date and time literals.
+* __1.3.0__: support for array predicate operators (any, all, none).
 
-* __1.4.0__: support for the `search` and `nsearch` operators, which allow for full-text index queries.
+* __1.4.0__: support for date and time literals.
 
-* __1.5.0__: support for geospatial queries:
+* __1.5.0__: support for the `search` and `nsearch` operators, which allow for full-text index queries.
+
+* __1.6.0__: support for geospatial queries:
   + _Literals_
     - Coordinate
     - Box
@@ -23,16 +25,16 @@ Welcome to the spleen-node wiki!
     - Compare whether or not two bounding boxes intersect.
     - Compare whether or not two paths intersect.
 
-* __1.6.0__: normalize() method that simplifies expressions, and standardizes the order of tuples in a `Clause`.
+* __1.7.0__: normalize() method that simplifies expressions, and standardizes the order of tuples in a `Clause`.
 
-* __1.7.0__: support for arithmetic operators:
+* __1.8.0__: support for arithmetic operators:
   + Add
   + Subtract
   + Multiply
   + Divide
   + Modulus
 
-* __1.8.0__: support for string functions:
+* __1.9.0__: support for string functions:
   + Concat
   + Substring
   + Reverse
@@ -51,7 +53,7 @@ Welcome to the spleen-node wiki!
   + Pad left
   + Pad right
 
-* __1.9.0__: support for date and time functions:
+* __1.10.0__: support for date and time functions:
   + Now
   + Add minutes
   + Add hours
@@ -67,7 +69,7 @@ Welcome to the spleen-node wiki!
   + Month
   + Day of week
 
-* __1.10.0__: support for math functions and constants:
+* __1.11.0__: support for math functions and constants:
   + Absolute value
   + Arccosine
   + Hyperbolic arccosine
