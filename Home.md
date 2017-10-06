@@ -6,7 +6,7 @@ Welcome to the spleen-node wiki!
 
 * ~~__1.2.0__: support for reordering statements given an ordered set of field targets.~~
 
-* __1.3.0__: support for array predicate operators (any, all, none).
+* __1.3.0__: support for array predicate operators (`any`, `all`, `none`).
 
 * __1.4.0__: support for date and time literals.
 
